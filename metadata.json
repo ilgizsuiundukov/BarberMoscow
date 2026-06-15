@@ -1,0 +1,6 @@
+{
+  "name": "MOW Barber Studio",
+  "description": "Premium barbershop in the heart of Moscow. Masterful cuts, traditional shaves, and an atmosphere of refined masculinity.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
